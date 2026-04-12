@@ -1,1 +1,7 @@
-{}
+{
+  "permissions": {
+    "additionalDirectories": [
+      "c:\\Users\\adamk\\Desktop\\dev\\claudeCodeCourseNate\\executiveAssistant\\.claude\\skills"
+    ]
+  }
+}
