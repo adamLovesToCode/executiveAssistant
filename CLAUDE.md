@@ -31,6 +31,7 @@ Active workstreams live in `projects/`. Each has a README with status and key da
 - `projects/aurelius-shirts/` — custom t-shirt business
 - `projects/networking-materials/` — BFW first-semester content (deadline: June 2026)
 - `projects/study-ai/` — AI learning and Claude coding
+- `projects/cashflow-assets/` — Vermietungs-Business (Modelle × Märkte; Brandenburg aktiv, Szczytna Parking Lot)
 
 ---
 
